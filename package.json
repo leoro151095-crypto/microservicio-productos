@@ -1,0 +1,24 @@
+{
+  "name": "microservicio-productos",
+  "version": "1.0.0",
+  "description": "Microservicio de Productos con Node.js, Express, MySQL y frontend basico",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js",
+    "init-db": "node src/models/initDb.js"
+  },
+  "keywords": [
+    "microservice",
+    "products",
+    "express",
+    "mysql"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.3"
+  }
+}

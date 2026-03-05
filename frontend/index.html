@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microservicio de Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Microservicio de Productos</h1>
+    <p class="subtitle">Gestion del catalogo de productos</p>
+
+    <section class="card">
+      <h2>Crear producto</h2>
+      <form id="createForm">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" required />
+
+        <label for="description">Descripcion</label>
+        <input id="description" name="description" required />
+
+        <label for="price">Precio</label>
+        <input id="price" name="price" type="number" min="0" step="0.01" required />
+
+        <button type="submit">Crear</button>
+      </form>
+      <p id="createMessage"></p>
+    </section>
+
+    <section class="card">
+      <h2>Consultar producto por ID</h2>
+      <form id="searchForm">
+        <label for="productId">ID</label>
+        <input id="productId" name="productId" type="number" min="1" required />
+        <button type="submit">Buscar</button>
+      </form>
+      <pre id="searchResult">Sin busquedas por ahora.</pre>
+    </section>
+
+    <section class="card">
+      <h2>Listado de productos</h2>
+      <button id="reloadBtn">Recargar productos</button>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Descripcion</th>
+              <th>Precio</th>
+              <th>Creado</th>
+            </tr>
+          </thead>
+          <tbody id="productsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
